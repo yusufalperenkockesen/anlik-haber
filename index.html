@@ -11,8 +11,10 @@
 @media(max-width:900px){main{display:block}aside{margin-top:36px}nav{gap:22px}section{height:58px}.brand{font-size:26px}section{padding:0 10px}nav,main{padding:0 17px}nav{height:40px;font-size:13px;gap:19px}.crumb{margin:17px 0 12px;font-size:12px;gap:8px}h1{font-size:clamp(29px,8.1vw,44px);line-height:1.1;letter-spacing:-1px;margin-bottom:12px;text-wrap:pretty}.lead{font-size:1.11em;line-height:1.4}.meta{font-size:12px;gap:5px;margin:13px 0}.tools{gap:5px}.tools button{width:32px;height:32px}.body{font-size:1.13em}img{width:calc(100% + 34px);margin-left:-17px;border-radius:0;aspect-ratio:auto}}@media(max-width:360px){.meta{font-size:11px}}
 
 .portrait{position:relative;margin:0 0 20px;overflow:hidden;border-radius:5px;container-type:inline-size;background:#161616}
-article .portrait img{width:100%;height:auto;margin:0;aspect-ratio:1.42;object-position:50% 18%;object-fit:cover;filter:brightness(.71) saturate(.76)}
-.portrait figcaption{position:absolute;right:3.5%;top:26%;padding:.45em .7em;background:#070707;color:white;border-radius:3px;font:700 clamp(12px,3.55cqw,21px)/1.19 Arial,sans-serif;text-align:left}
+.portrait{aspect-ratio:1.42/1;isolation:isolate}
+.portrait:before{content:"";position:absolute;inset:-12%;background:url("yildirim-karabay.jpeg") center 30%/cover;filter:grayscale(100%) blur(22px) brightness(.5)}
+article .portrait img{position:absolute;left:18%;top:0;width:64%;height:100%;margin:0;object-position:50% 14%;object-fit:cover;filter:grayscale(100%) brightness(.84) contrast(1.07);-webkit-mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent)}
+.portrait figcaption{position:absolute;left:68%;top:25%;padding:.45em .7em;background:#070707;color:white;border-radius:3px;font:700 clamp(12px,3.55cqw,21px)/1.19 Arial,sans-serif;text-align:left}
 .portrait figcaption:before{content:"";position:absolute;right:100%;top:50%;transform:translateY(-50%);border:.48em solid transparent;border-right:.7em solid #070707}
 .body p{margin:16px 0}.olay{margin:22px 0 24px}.olay figcaption{font:13px/1.45 Arial,sans-serif;color:#626974;margin-top:7px}
 @media(max-width:900px){.portrait{margin:0 -17px 18px;border-radius:0}}
@@ -26,12 +28,13 @@ article .portrait img{width:100%;height:auto;margin:0;aspect-ratio:1.42;object-p
 <figure class="portrait"><img class="portre" src="yildirim-karabay.jpeg" alt="Yıldırım Karabay" fetchpriority="high"><figcaption>Yıldırım<br>Karabay</figcaption></figure>
 <div class="body">
 <p>İstanbul’da bir evden silah sesleri geldiği ihbarı üzerine adrese polis ve sağlık ekipleri sevk edildi. Sağlık ekipleri, evin salonunda buldukları Yıldırım Karabay’ın hayatını kaybettiğini belirledi.</p>
-<figure class="olay"><img src="olay-yeri.jpeg?v=salon" alt="Taş duvarlı salonun önünden geçen sarı olay yeri şeridi"><figcaption>Temsili görsel</figcaption></figure>
+
 <h2>Oğlu kısa süre önce tutuklanmıştı</h2>
 <p>Karabay’ın oğlu <strong>Rüzgar Karabay</strong>, Beykoz’da bir eve düzenlenen silahlı baskın sırasında Bozkurt Hanoğlu ile birlikte yakalanmış, çıkarıldığı mahkemece tutuklanmıştı.</p>
 <h2>Cinayet, Beykoz’daki baskına misilleme mi?</h2>
 <p>Cinayet soruşturmasında Beykoz’daki baskın da mercek altına alındı. Ekipler, Yıldırım Karabay’ın oğluna yönelik bir misilleme amacıyla hedef alınıp alınmadığını araştırıyor.</p>
 <p>İki olay arasında henüz kesin bir bağlantı kurulmadı.</p>
+<figure class="olay"><img src="olay-yeri.jpeg?v=salon" alt="Taş duvarlı salonun önünden geçen sarı olay yeri şeridi"><figcaption>Temsili görsel</figcaption></figure>
 </div></article>
 <aside id="son"><h2>Son Dakika</h2>
 <details id="asayis"><summary><time>14.52</time>Karabay cinayetinde misilleme ihtimali araştırılıyor</summary><p>Soruşturmada, cinayetin Beykoz’daki silahlı baskınla bağlantısı inceleniyor.</p></details>
